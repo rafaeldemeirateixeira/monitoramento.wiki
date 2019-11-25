@@ -1,4 +1,4 @@
-### Se a maquina cair
+### Adicionar no boot da máquina
 ```
 ~$ systemctl start node_exporter
 ~$ systemctl start alertmanager
